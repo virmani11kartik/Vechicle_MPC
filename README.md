@@ -18,14 +18,19 @@ aims to demonstrate the feasibility and potential of using ML-based predictions 
 reliability and accuracy of MPC controllers for autonomous vehicles operating in complex and
 uncertain environments.
 
+### GENERAL FEEDBACK LOOP FOR VEHICLES
 ![alt text](image.png)
 
+### TEST CASES
 ![alt text](image-1.png)
 
+### MODIFIED FEEDBACK LOOP WITH ML MODEL
 ![alt text](image-2.png)
 
+### MODEL ARCHITECTURE
 ![alt text](image-3.png)
 
+### RESULTS
 ![alt text](image-4.png)
 
 ![alt text](image-5.png)
